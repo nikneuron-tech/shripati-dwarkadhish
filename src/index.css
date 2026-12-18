@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas: #0E0A07;
+    --band: #16100B;
+    --card: #1D150F;
+    --line: rgba(229, 170, 66, 0.22);
+    --line-strong: rgba(229, 170, 66, 0.45);
+    --gold: #F0C465;
+    --gold-deep: #C48421;
+    --ink: #FAF3E3;
+    --ink-body: #DFD2BE;
+    --ink-meta: #B5A38C;
+    --veg: #2E9B5B;
+    --wa: #1F8E49;
+    --error: #F87171;
+    --radius-sm: 10px;
+    --radius: 16px;
+    --radius-lg: 24px;
+  }
+
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--canvas);
+    color: var(--ink);
+  }
+
+  html[lang="hi"] body {
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Cormorant Garamond', 'Noto Sans Devanagari', Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #FFF0C2 0%, #F0C465 45%, #C98A26 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-gold-gradient {
+  background: linear-gradient(135deg, #FCE39D 0%, #E5AA42 55%, #C48421 100%);
+}
+
+.btn-gold-gradient:hover {
+  background: linear-gradient(135deg, #FFF0C2 0%, #F0C465 55%, #D4942D 100%);
+}
+
+.hero-night-scrim {
+  background: linear-gradient(
+    to bottom,
+    rgba(14, 10, 7, 0.92) 0%,
+    rgba(14, 10, 7, 0.72) 45%,
+    rgba(14, 10, 7, 0.55) 75%,
+    rgba(14, 10, 7, 0.96) 100%
+  );
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0E0A07;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(229, 170, 66, 0.35);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .animate-pulse {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
